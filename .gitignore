@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+.pytest_cache/
+
+# Large ML model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
