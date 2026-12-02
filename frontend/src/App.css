@@ -222,6 +222,151 @@
     display: none;
   }
 }
-body {
-  background: red !important;
+
+
+.recommendation-header {
+  padding: 35px;
+  background: white;
+  border-bottom: 1px solid #e5e9e4;
 }
+
+.recommendation-header h1 {
+  color: #203b2a;
+  margin: 20px 0 8px;
+}
+
+.recommendation-header p {
+  color: #77827a;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #31834c;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.recommendation-container {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 25px;
+}
+
+.recommendation-form,
+.result-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #e5e9e4;
+}
+
+.form-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #31834c;
+  margin-bottom: 30px;
+}
+
+.form-title h2 {
+  color: #203b2a;
+  font-size: 21px;
+}
+
+.form-title p {
+  color: #77827a;
+  margin-top: 6px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #405448;
+}
+
+.form-group input {
+  padding: 13px;
+  border: 1px solid #dce4dc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #31834c;
+  box-shadow: 0 0 0 3px #e8f4e9;
+}
+
+.recommend-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 30px;
+  background: #287b43;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.recommend-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.result-card {
+  margin-top: 25px;
+  text-align: center;
+  color: #31834c;
+}
+
+.result-card h2 {
+  color: #405448;
+  margin: 12px;
+}
+
+.result-card h1 {
+  font-size: 34px;
+  color: #247a43;
+  margin: 15px;
+  text-transform: capitalize;
+}
+
+.result-card p {
+  color: #53615a;
+  margin-bottom: 12px;
+}
+
+.result-card small {
+  color: #77827a;
+}
+
+.error-message {
+  color: #c0392b;
+  margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-header {
+    padding: 22px;
+  }
+}
+
